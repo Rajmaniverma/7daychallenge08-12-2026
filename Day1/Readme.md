@@ -1,0 +1,1 @@
+This is a simple AI chatbot that give answer every question  . it is usually a easy bot or AI assistant made using Groq api and backend FastApi and frontend React it's day 08/12/2026 and this is my first project of Week1

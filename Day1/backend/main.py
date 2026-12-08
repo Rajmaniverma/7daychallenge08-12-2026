@@ -12,8 +12,10 @@ my_api_key = os.getenv("GROQ_API_KEY")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
-    allow_origins=['https://7daychallenge08-12-2026.vercel.app']
+    allow_origins=[
+        "http://localhost:5173",
+        "https://7daychallenge08-12-2026.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

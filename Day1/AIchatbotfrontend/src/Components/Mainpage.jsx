@@ -10,7 +10,7 @@ const handleSend = async (questionText) => {
     setIsLoading(true);
 
     try {
-        const response = await fetch("http://localhost:8000/chat", {
+        const response = await fetch("https://sevendaychallenge08-12-2026.onrender.com/chat", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
@@ -42,7 +42,7 @@ const handleSend = async (questionText) => {
 
   return (
     <div className="text-black w-full min-h-screen flex items-center justify-center p-4 bg-gray-100">
-        
+
       <div className="w-full max-w-6xl h-[80vh] bg-slate-200 mx-auto flex flex-col rounded-xl overflow-hidden shadow-lg">
         
         <div className="flex-1 w-full overflow-y-auto p-4">
